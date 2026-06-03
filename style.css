@@ -16,13 +16,14 @@
     text-align:center;
 }
 
-.profile-img{
-    width:180px;
-    height:180px;
-    border-radius:50%;
-    object-fit:cover;
-    border:5px solid white;
-    box-shadow:0 0 25px white;
+.profile-img {
+    display:flex;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #fff;
+    max-width: 100%;
 }
 
 .navbar{
